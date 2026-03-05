@@ -1,0 +1,11 @@
+.gallery{
+    font-family: "DynaPuff", cursive;
+    color: white;
+    text-shadow: 6px 4px 15px goldenrod;
+    font-size: 40px;
+}
+#galcol{
+    background-color: black;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
